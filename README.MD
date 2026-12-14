@@ -29,7 +29,7 @@ My favorite tech stack:
 
 <!--
 <p align="center">
-    <img style="display: inline;" src="https://streak-stats.demolab.com/?user=ramondeleonca&locale=en&mode=daily&theme=react&hide_border=false&border_radius=5&order=3" height="175px">
+    <img style="display: inline;" src="https://streak-stats.demolab.com/?user=ramondeleonca&locale=en&mode=daily&theme=react&hide_border=false&border_radius=5&order=3&hide=other" height="175px">
 </p>
 -->
 
@@ -42,5 +42,5 @@ No activity tracked
 END_SECTION:waka-->
 
 <p align="center">
-<img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=2255&api_domain=hackatime.hackclub.com&theme=react&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=20"/>
+<img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=2255&api_domain=hackatime.hackclub.com&theme=react&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=20&hide=other"/>
 </p>
